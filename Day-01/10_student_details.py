@@ -1,0 +1,5 @@
+Name = input("Enter your name: ")
+Roll_Number = input("Enter your roll number: ")
+Branch = input("Enter your branch: ")
+percentage = input("Enter your percentage: ")
+print(f"Name: {Name} \nRoll Number: {Roll_Number}\nBranch: {Branch}\nPercentage: {percentage}")
